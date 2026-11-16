@@ -23,13 +23,11 @@ yarn-debug.log*
 yarn-error.log*
 
 # Debug
-.env.local
 .env.development.local
 .env.test.local
 .env.production.local
 
 # IDE
-.vscode/
 .idea/
 *.swp
 *.swo
@@ -47,10 +45,9 @@ Thumbs.db
 .vercel
 
 # Environment
-.env
-.env.local
 .env.*.local
 
 # Temporary files
 *.tmp
 .cache/
+config.bat
